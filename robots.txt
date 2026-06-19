@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shonatacandos.github.io/web-portal-leisu-com/sitemap.xml
